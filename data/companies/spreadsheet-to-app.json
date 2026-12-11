@@ -1,0 +1,20 @@
+{
+  "id": "spreadsheet-to-app",
+  "name": "Spreadsheet to App",
+  "industry": "productivity-tools",
+  "resources": [
+    {
+      "id": "spreadsheet-to-app-service-request-second-session",
+      "title": "Check whether a status change reaches a second session",
+      "url": "https://spreadsheettoapp.ai/compare/service-request-app-demos#check-a-second-session",
+      "type": "blog or article",
+      "topics": [
+        "functional-testing",
+        "exploratory-testing",
+        "test-data-management"
+      ],
+      "addedDate": "2026-12-12",
+      "description": "A published service-request acceptance check using two isolated browser sessions, a reload, and a four-row CSV fixture to distinguish a local UI state change from persistence."
+    }
+  ]
+}
