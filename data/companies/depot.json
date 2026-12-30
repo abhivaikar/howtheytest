@@ -1,0 +1,29 @@
+{
+  "id": "depot",
+  "name": "Depot",
+  "industry": "developer-tools",
+  "website": "https://depot.dev",
+  "resources": [
+    {
+      "id": "how-we-load-tested-depot-metal-before-sc-5d6c5cff",
+      "title": "How we load tested Depot Metal before scaling up",
+      "url": "https://depot.dev/blog/how-we-load-tested-depot-metal-before-scaling-up",
+      "type": "blog or article",
+      "topics": [
+        "load-testing",
+        "backend-testing"
+      ]
+    },
+    {
+      "id": "splitting-a-real-test-suite-with-depot-dcb17517",
+      "title": "Splitting a real test suite with Depot",
+      "url": "https://depot.dev/blog/splitting-a-real-test-suite-with-depot",
+      "type": "blog or article",
+      "topics": [
+        "integration-testing",
+        "ci-cd",
+        "test-automation"
+      ]
+    }
+  ]
+}
